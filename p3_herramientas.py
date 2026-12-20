@@ -79,7 +79,7 @@ MCP_SERVIDORES = {
         "url": "https://docs.langchain.com/mcp",
     }
 }
-MCP_HERRAMIENTA = "search_docs"
+MCP_HERRAMIENTA = "search_docs_by_lang_chain"
 
 
 @tool
